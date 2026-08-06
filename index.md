@@ -17,8 +17,8 @@ I enjoy building hardware systems and utilising engineering concepts into practi
 ### Modular Slurry 3D Printer
 Designed and developed a slurry-based 3D printer for material deposition and experimental fabrication applications.
 
-### AviBot
-An egg picking robot with autonomous navigation to be deployed in poultry farms.
+### Mobile Manipulator Robot
+A mobile manipulator robot
 
 ---
 
