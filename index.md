@@ -61,7 +61,7 @@ I am a Mechanical Engineering undergraduate at NIT Calicut with hands-on experie
 ## Skills & Interests
 
 - **Technical Skills:** CAD, 3D Printing, Finite Element Analysis (FEA), Prototype Development, ROS 2 / Gazebo, MATLAB, Python
-- **Interests:** Manufacturing Automation, Rapid Prototyping, Robotics, Football, Photography, Singing, Travel
+- **Interests:** Football, Photography, Singing, Travel
 
 ---
 
